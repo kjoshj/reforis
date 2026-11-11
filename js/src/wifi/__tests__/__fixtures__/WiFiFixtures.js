@@ -61,7 +61,7 @@ export const wifiFixtures = {
             hidden: false,
             htmode: "VHT80",
             band: "5g",
-            id: 0,
+            device_name: "radio0",
             password: "testpass",
         },
         {
@@ -118,7 +118,7 @@ export const wifiFixtures = {
             hidden: false,
             htmode: "VHT80",
             band: "5g",
-            id: 1,
+            device_name: "radio1",
             password: "testpass",
         },
     ],
