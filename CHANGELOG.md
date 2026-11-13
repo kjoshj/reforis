@@ -8,6 +8,19 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [3.11.0] - 2026-11-13
+
+### Added
+
+- Added & updated Weblate translations
+
+### Changed
+
+- Updated Foris JS library to version 6.13.0
+- Updated several npm dependencies
+- Made sure that js scripts from plugins are not cached
+- NPM audit fix
+
 ## [3.10.1] - 2026-09-25
 
 ### Changed
@@ -791,7 +804,8 @@ and this project adheres to
 
 - Initial version
 
-[unreleased]: https://gitlab.nic.cz/turris/reforis/reforis/-/compare/v3.10.1...master
+[unreleased]: https://gitlab.nic.cz/turris/reforis/reforis/-/compare/v3.11.0...master
+[3.11.0]: https://gitlab.nic.cz/turris/reforis/reforis/-/compare/v3.10.1...v3.11.0
 [3.10.1]: https://gitlab.nic.cz/turris/reforis/reforis/-/compare/v3.10.0...v3.10.1
 [3.9.3]: https://gitlab.nic.cz/turris/reforis/reforis/-/compare/v3.9.2...v3.9.3
 [3.9.2]: https://gitlab.nic.cz/turris/reforis/reforis/-/compare/v3.9.1...v3.9.2
